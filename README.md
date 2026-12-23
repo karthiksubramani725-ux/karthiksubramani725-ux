@@ -1,71 +1,68 @@
+
 <div align="center">
 
 # KARTHIK SUBRAMANI
 
-### `GAMEPLAY SYSTEMS` • `GAME AI` • `RUNTIME TELEMETRY & TOOLING` • `GAME ECONOMY`
+### `GAMEPLAY SYSTEMS` • `GAME AI` • `RUNTIME TOOLING`
 
-📍 Mumbai, India | 🎯 Open to Relocation in Tokyo, Japan
+📍 Mumbai, India
 
-**M.Sc. Engineering and Computer Science** — GISMA University of Applied Sciences, Germany
+**M.Sc. Engineering and Computer Science**
 
-*Developing player-responsive gameplay systems, Dynamic Difficulty Adjustment (DDA) frameworks, runtime memory diagnostics, and mathematically balanced game economies.*
+Exploring player-responsive gameplay systems, Dynamic Difficulty Adjustment, game AI, runtime telemetry, and interactive game technologies.
 
 </div>
 
 ---
 
-### 🔒 Portfolio & IP Transparency Note
-
-To respect intellectual property and third-party engine/game licensing, proprietary game binaries and restricted assets are withheld from public repositories. Every project below links directly to its architectural documentation, telemetry logic, and iterative build history. Full walkthroughs, code reviews, and live telemetry demonstrations are available upon request during technical interviews.
-
----
-
 ## ⚡ Engineering Arsenal
 
-| Domain | Technologies, APIs & Tooling |
+| Domain | Technologies & Tools |
 | :--- | :--- |
-| **Core Programming** | `C++` • `Python` |
-| **Runtime & Memory Diagnostics** | `Win32 API` • `pymem` • `Cheat Engine` • `NFSVLTEd` • Process Attachment, DLL Integration & Pointer-Chain Analysis |
-| **Game Engines & Frameworks** | `Unreal Engine 5 (5.8.4)` • `Blueprints` • State-Machine, Progression & Economy Architecture |
-| **AI & Local Backend Tooling** | `Ollama` (`Phi-3` / `Mistral`) • `FastAPI` • Local LLM Inference & Session Persistence |
-| **QA & Telemetry Workflow** | `Git` • `GitHub` • Crash/Regression Reproduction, Telemetry Logging & Iterative Build Archiving |
+| **Programming** | `Python` • `C++` |
+| **Runtime & Memory Tools** | `pymem` • `Cheat Engine` • `NFSVLTEd` • Windows Process Interaction |
+| **Game Development** | `Unreal Engine 5` • `Blueprints` |
+| **AI & Backend** | `Ollama` • `FastAPI` • Local LLM Integration |
+| **Development Workflow** | `Git` • `GitHub` |
 
 ---
 
-## 🚀 Featured Systems & Engineering Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏎️ [PRIMUS (v0.2.7)](https://github.com)
+### 🏎️ [PRIMUS — v0.2.7](https://github.com/karthiksubramani725-ux/Primus)
 
 **Player-Responsive Intelligence Managing User Scenarios**
 
-An experimental, low-level runtime telemetry and Dynamic Difficulty Adjustment (DDA) framework developed across **26 iterative builds** for closed-source racing game architectures.
+An experimental, rule-based Dynamic Difficulty Adjustment prototype developed for *Need for Speed: Most Wanted (2005)*.
 
-- **Closed-Source Runtime Memory Mapping:** Investigated static/dynamic pointer chains and implemented Win32 process attachment to extract live player velocity and race-state telemetry without source access.
-- **Real-Time Behavioural Modelling:** Maintains a rolling history window of player velocity and acceleration deltas to compute a bounded player-aggression score (`0–10`).
-- **Rule-Based DDA Evaluation Engine:** Converts behavioural aggression telemetry into a bounded difficulty scale (`0–20`) with controlled variance and live terminal monitoring.
-- **Cross-Engine Exploration:** Investigated runtime telemetry and experimental DLL/memory-write pathways across **EAGL** (*Need for Speed: Most Wanted 2005*), **Re-Volt Engine** (*Re-Volt*), and **Juice Games Engine** (*Juiced 2: Hot Import Nights*).
+- Live player-speed telemetry.
+- Rolling speed-history analysis.
+- Aggression scoring (0–10).
+- Proposed difficulty calculation (0–20).
+- Experimental runtime memory interaction.
 
-`C++` `Python` `Win32 API` `pymem` `Cheat Engine` `Game AI` `DDA`
+Developed through 26 iterative builds.
+
+`Python` `pymem` `Game AI` `DDA`
 
 </td>
 <td width="50%" valign="top">
 
-### 🥛 [A Glass of Water](https://github.com)
+### 🥛 [A Glass of Water](https://github.com/karthiksubramani725-ux/A-Glass-Of-Water)
 
-**Systems-Driven Psychological Horror (Unreal Engine 5.8.4)**
+**Systems-Driven Psychological Horror**
 
-A solo first-person psychological horror project architected around interdependent survival telemetry, procedural spatial escalation, and diegetic tension loops.
+An Unreal Engine 5.8.4 game project.
 
-- **Verified Playable Baseline:** Built on **UE 5.8.4** (First-Person Survival Horror template) with confirmed player locomotion, camera rigging, and interior level blockout (*Modern House Pack Vol. 1* staged).
-- **Three-Variable Survival State-Machine (Architected):** Interdependent *Thirst*, *Awareness*, and *Sleepiness* telemetry loops driving movement responsiveness, sensory distortion shaders, and threat spawn thresholds.
-- **Algorithmic Consumable Modifiers:** Multi-tiered state overrides including delayed debuffs, placebo/crash fatigue loops, and late-game ceiling expansions.
-- **Procedural & Companion AI Design:** Dynamic night-cycle corridor topology lengthening and post-Day 14 spatial-radius safe-zone projection.
+The current baseline uses the First Person Blueprint template, with player locomotion, mouse-look and initial level layout.
 
-`Unreal Engine 5` `Blueprints` `Systems Design` `State Machines` `Game AI`
+Survival mechanics, progression systems, threats and companion AI remain planned development features.
+
+`Unreal Engine 5` `Blueprints` `Game Systems`
 
 </td>
 </tr>
@@ -73,33 +70,35 @@ A solo first-person psychological horror project architected around interdepende
 <tr>
 <td width="50%" valign="top">
 
-### 📖 [Project Resurrections](https://github.com)
+### 📖 [Project Resurrections](https://github.com/karthiksubramani725-ux/Project-Resurrections)
 
-**Turn-Based RPG Systems Bible & Economy Architecture**
+**RPG Systems Design & Documentation**
 
-A multi-volume Game Design Document (GDD) and systems engineering bible deconstructing monster-taming and turn-based RPG frameworks into quantitative, testable mathematical models.
+A multi-volume game-design project exploring:
 
-- **Anti-Inflation Economy Architecture:** Balances currency faucets (battle payouts, world scavenging) against deliberate progression sinks (healing consumables, capture hardware, stat-training facilities).
-- **Combat Math & Progression Curves:** Models turn-order priority queues, damage formulas, type-effectiveness multipliers, logarithmic XP curves, and soft spatial gating.
-- **Hidden vs. Visible Mechanics:** Separates clean frontend UI indicators from backend deterministic/pseudo-random formulas (effort values, critical thresholds).
-- **Tiered AI Decision-Tree Heuristics:** Scales opponent logic from predictable encounters to adaptive tactical trainers evaluating party weaknesses and resource conservation.
+- Turn-based combat mathematics.
+- Progression and level scaling.
+- Economy faucets and sinks.
+- AI combat decision-making.
+- World and encounter design.
 
-`Game Design` `Economy Design` `Combat Math` `Level Scaling` `AI Heuristics`
+`Game Design` `Systems Architecture` `Economy Design`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔧 [Chazz](https://github.com)
+### 🔧 [Chazz](https://github.com/karthiksubramani725-ux/Chazz)
 
-**Local AI Gaming & Technical Diagnostics Companion**
+**Local AI Gaming Companion**
 
-A locally hosted conversational assistant built for offline gameplay support and domain-specific engineering diagnostics (including ECU tuning, drivetrain diagnostics, and gear-ratio logic) without cloud dependencies.
+A locally run conversational application featuring:
 
-- **Backend & Local Inference:** Powered by a **FastAPI** server integrated with local **Ollama** models (`Phi-3` default / `Mistral` configurable via environment variables).
-- **Atomic Session Persistence:** Implements UUID-keyed browser local storage backed by atomic per-session JSON file persistence (`CHAZZ_DATA_DIR`) to prevent data corruption.
-- **Interactive Workflow Controls:** Supports message editing, response regeneration, conversation clearing, `/api/health` diagnostics, and graceful offline error handling.
+- FastAPI backend.
+- Ollama local-model integration.
+- Session-scoped JSON conversation persistence.
+- Chat management and interaction features.
 
-`Python` `FastAPI` `Ollama` `Mistral` `Phi-3` `Local AI`
+`Python` `FastAPI` `Ollama`
 
 </td>
 </tr>
@@ -107,55 +106,66 @@ A locally hosted conversational assistant built for offline gameplay support and
 
 ---
 
-## 🏗️ System Architecture Snapshots
+## 🎮 Official Game Testing Experience
 
-#### 1. PRIMUS — Closed-Source Runtime Telemetry & DDA Pipeline
+**Invited Closed-Beta Testing | 2019–2025**
 
-```text
-[Target Racing Process] ──▶ [Win32 Process Attachment] ──▶ [Pointer-Chain Telemetry Read]
-                                                                       │
-[Live Terminal Monitor] ◀── [DDA Scale Evaluator (0–20)] ◀── [Rolling Velocity & Aggression (0–10)]
+Participated in officially invited closed-beta programmes for:
 
+- Call of Duty: Mobile
+- Call of Duty: Warzone Mobile
+- F1 23
+- F1 24
+- Battlefield 6
+- skate.
 
-🎮 Official Game Testing Experience
+Testing activities included:
 
-Invited Closed-Beta Testing | 2019–2025
-Participated in officially invited closed-beta programmes across major AAA mobile, racing, and shooter franchises:
-• Titles Tested: Call of Duty: Mobile, Call of Duty: Warzone Mobile, F1 23, F1 24, Battlefield 6, skate.
-• QA & Telemetry Workflow:
-	• Observed build stability, frame-pacing anomalies, and runtime crashes across pre-release builds.
-	• Identified unexpected gameplay edge cases, physics/collision issues, and progression blockers.
-	• Documented structured reproduction steps, exact occurrence conditions, and triggering actions.
-	• Submitted tracked diagnostic feedback using assigned beta-tester identification codes.
+- Observing build stability and crashes.
+- Identifying unexpected gameplay behaviour.
+- Recording issue descriptions, occurrence conditions and triggering actions.
+- Submitting feedback using assigned beta-tester identification codes.
 
-💼 Professional Experience
+---
 
-5CA — Game Support Agent (Ubisoft Project)
-May 2026 – August 2026 | Direct Contract | Remote
-• Provided player-facing technical troubleshooting, account/platform diagnostics, and live-service issue escalation for Ubisoft titles.
-• Documented recurring player-reported bugs, connectivity patterns, and reproduction details to support live operations and QA workflows.
+## 💼 Professional Experience
 
-🎓 Education
+**5CA — Game Support Agent (Ubisoft Project)**
 
-M.Sc. Engineering and Computer Science
-GISMA University of Applied Sciences, Germany
+*May 2026 – August 2026 | Direct Contract | Remote*
+
+---
+
+## 🎓 Education
+
+**M.Sc. Engineering and Computer Science**  
+GISMA University of Applied Sciences, Germany  
 October 2023 – October 2025
-Bachelor of Commerce
-University of Mumbai, India
+
+**Bachelor of Commerce**  
+University of Mumbai, India  
 2019 – May 2022
 
-🔭 Areas of Interest
+---
 
-• Game AI and intelligent NPC / opponent decision-making.
-• Dynamic Difficulty Adjustment (DDA) and player behaviour modelling.
-• Adaptive gameplay systems and survival/tension state machines.
-• Runtime telemetry, memory diagnostics, and game-process interaction.
-• Game economy faucets/sinks, combat math, and progression scaling.
-• Racing-game AI, vehicle telemetry, and physics/simulation systems.
+## 🔭 Areas of Interest
 
-📫 Connect
+- Game AI and intelligent NPC behaviour.
+- Dynamic Difficulty Adjustment.
+- Player behaviour modelling.
+- Adaptive gameplay systems.
+- Runtime telemetry and game-process interaction.
+- Gameplay systems architecture.
+- Racing-game AI and simulation systems.
 
-📧 Email: karthiksubramani725@gmail.com • 🐙 GitHub Repositories: github.com
-Target Roles: New-Graduate / Junior Gameplay Systems Programmer • Engine & Tools Programmer • Game AI / Technical Systems Designer (Japan)
+---
+
+## 📫 Connect
+
+<div align="center">
+
+📧 [Email](mailto:karthiksubramani725@gmail.com)
+
+🐙 [GitHub Repositories](https://github.com/karthiksubramani725-ux?tab=repositories)
+
 </div>
-```
